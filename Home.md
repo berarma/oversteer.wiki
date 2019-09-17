@@ -20,4 +20,10 @@ Examples of use:
 * https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/fftest.c
 * https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/ffset.c
 
-
+Others:
+* https://github.com/Eliasvan/Linux-Force-Feedback/wiki
+* https://github.com/ValveSoftware/Proton/issues/2366
+* https://steamcommunity.com/groups/linuxff/discussions/0/405692224235574471/
+* https://forum.scssoft.com/viewtopic.php?f=109&t=249622
+* https://www.desktopsimulators.com/forum/showthread.php?tid=378
+* https://lkml.org/lkml/2014/5/21/325
