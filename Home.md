@@ -13,6 +13,14 @@ Kernel related links:
 * https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/hid/hid-lg4ff.c
 * https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/hid/hid-logitech-hidpp.c
 * https://www.kernel.org/doc/Documentation/hid/hidraw.txt
+* https://github.com/edwin-v/linux-hid-lg4ff-next
+
+KLGD (Kernel Library for Gaming Devices):
+* https://www.rootopen.com/git/5b8ba94564fec049aff8a200
+* https://gitlab.com/madcatx/LinuxFF-KLGD
+* https://github.com/Eliasvan/Linux-Force-Feedback/wiki/Logitech-gaming-devices-using-KLGD
+* https://github.com/chrisaq/linux-klgd
+* https://github.com/edwin-v/hid-lg4ff-klgd
 
 SDL2 related links:
 * https://wiki.libsdl.org/CategoryForceFeedback
@@ -24,7 +32,6 @@ Examples of use:
 
 Others:
 * https://github.com/Eliasvan/Linux-Force-Feedback/wiki
-* https://github.com/edwin-v/linux-hid-lg4ff-next
 * https://lkml.org/lkml/2014/4/26/115
 * https://github.com/ValveSoftware/Proton/issues/2366#issuecomment-529254481
 * https://steamcommunity.com/groups/linuxff/discussions/0/405692224235574471/
