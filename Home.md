@@ -16,7 +16,6 @@ Kernel related links:
 * https://github.com/edwin-v/linux-hid-lg4ff-next
 
 KLGD (Kernel Library for Gaming Devices):
-* https://www.rootopen.com/git/5b8ba94564fec049aff8a200
 * https://gitlab.com/madcatx/LinuxFF-KLGD
 * https://github.com/Eliasvan/Linux-Force-Feedback/wiki/Logitech-gaming-devices-using-KLGD
 * https://github.com/chrisaq/linux-klgd
