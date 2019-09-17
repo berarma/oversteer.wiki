@@ -1,0 +1,23 @@
+# Resources for Oversteer development
+
+Steering wheels are seen by the system as joysticks with several axes, buttons and FFB. The axes and buttons are no problem, but FFB uses propietary protocols.
+
+Currently, the Linux kernel provides an API to access FFB in Logitech wheels through _evdev_. SDL2 has also APIs for handling FFB.
+
+Logitech FFB docs:
+* https://opensource.logitech.com/opensource/index.php/Technical_Information
+
+Kernel links:
+* https://www.kernel.org/doc/html/latest/input/ff.html
+* https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/hid/hid-lg4ff.c
+* https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/hid/hid-logitech-hidpp.c
+
+SDL2 links:
+* https://wiki.libsdl.org/CategoryForceFeedback
+* https://hg.libsdl.org/SDL/file/d953f28d33e3/src/haptic/linux/SDL_syshaptic.c
+
+Examples of use:
+* https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/fftest.c
+* https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/ffset.c
+
+
