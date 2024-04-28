@@ -24,9 +24,6 @@ Examples of use:
 * https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/fftest.c
 * https://sourceforge.net/p/linuxconsole/code/ci/master/tree/utils/ffset.c
 
-Logitech FFB docs:
-* https://opensource.logitech.com/opensource/index.php/Technical_Information
-
 Others:
 * https://github.com/Eliasvan/Linux-Force-Feedback/wiki
 * https://lkml.org/lkml/2014/4/26/115
